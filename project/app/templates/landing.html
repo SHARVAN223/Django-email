@@ -1,0 +1,9 @@
+ <h1>Django Email Service</h1>
+
+<from action="{% url 'send_otp' %}" method='POST'>
+    {% csrf_token %}
+   
+    Enter Email :<input type="email" name="email">
+
+    <button type="submit">Submit</button>
+</from>
